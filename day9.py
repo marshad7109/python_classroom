@@ -6,9 +6,3 @@ for x in val:
 else:
     pass        
 
-
-#######################
-
-name="arshad"
-course="python"
-print(f"my name is {name} and i am learning {course} course")
